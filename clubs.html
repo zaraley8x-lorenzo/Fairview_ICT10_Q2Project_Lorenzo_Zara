@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Showcase | Drill 2</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <nav>
+        <h2>Student Showcase 2026</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="elements.html">Element Checker</a>
+            <a href="clubs.html" class="active">School Clubs</a>
+            <a href="creator.html">Meet the Creator</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>My ICT Portfolio</h1>
+        <p>Grade 10 | Second Quarter</p>
+    </header>
+
+    <div class="container">
+
+        <h1>Writing Club Membership</h1>
+        <p class="subtitle">Add a new member to the student club!</p>
+
+        <form id="ClubMembersCheck" py-submit="add_member">
+            <label for="name">First Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter first name" required>
+            <br><br>
+            <label for="surname">Last Name</label>
+            <input type="text"id="surname" name="surname" placeholder="Enter last name" required>
+            <br><br>
+            <button type="submit">Add Member</button>
+        </form>
+
+        <div id="confirmed-members"></div>
+
+    </div>
+
+    <script type="py" src="drill.py"></script>
+
+</body>
+</html>
